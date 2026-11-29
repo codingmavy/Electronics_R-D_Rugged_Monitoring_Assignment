@@ -19,11 +19,23 @@
 
 ## System Block Diagram & Completed 4-Layer PCB
 
-![System Block Diagram](./docs/block_diagram.svg)
+<p align="center">
+  <img src="./docs/block_diagram.svg" alt="System Block Diagram" width="98%"/>
+</p>
 
-| Completed 4-Layer PCB (3D Top View) | PT100 Channel 1 (`U7 MAX31865xAP`) | 4–20 mA Channel 1 (`U6 TPS26610` + `U5 ADS1118`) |
-|---|---|---|
-| ![PCB 3D Top](./docs/pcb_3d_top.png) | ![PT100 Ch1 Schematic](./docs/schematic_pt100_ch1.png) | ![4-20 mA Ch1 Schematic](./docs/schematic_4_20ma_ch1.png) |
+<br/>
+
+**Completed 4-Layer PCB — 3D Top View (94.0 × 63.3 mm · 4-Layer FR4 · KiCad 10)**
+
+<p align="center">
+  <img src="./docs/pcb_3d_top.png" alt="Completed 4-Layer PCB 3D Top View" width="88%"/>
+</p>
+
+<br/>
+
+| PT100 Channel 1 (`U7 MAX31865xAP`) | 4–20 mA Channel 1 (`U6 TPS26610` + `U5 ADS1118`) |
+|:---:|:---:|
+| ![PT100 Ch1 Schematic](./docs/schematic_pt100_ch1.png) | ![4-20 mA Ch1 Schematic](./docs/schematic_4_20ma_ch1.png) |
 
 ---
 
