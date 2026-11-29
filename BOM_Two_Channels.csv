@@ -1,0 +1,13 @@
+Channel,Designator,Qty,Value_or_MPN,Manufacturer,Package,Tolerance_Rating,Role_and_Notes,Datasheet_Reference
+PT100 Ch 1,U7,1,MAX31865AAP+,Analog Devices,SSOP-20,"15-bit, +/-0.5 C total acc, +/-45 V input prot.","Ratiometric RTD-to-digital converter, 82 dB 50/60 Hz notch, SPI",https://www.analog.com/media/en/technical-documentation/data-sheets/MAX31865.pdf
+PT100 Ch 1,R12,1,400 ohm,Vishay / Yageo (Thin-Film),0805 SMD,"+/-0.1%, +/-15 ppm/C, 0.125 W","Precision ratiometric reference resistor across REFIN+/REFIN-",IEC 60751 / MAX31865 Ref
+PT100 Ch 1,"R10, R14",2,0 ohm (DNP for 4-wire),Generic Thick-Film,0805 SMD,0 ohm jumper,Fit 0 ohm for 2-wire RTD; leave DNP for 4-wire Kelvin RTD,MAX31865 Datasheet Sec. 2/4-Wire
+PT100 Ch 1,"C19, C21",2,100 nF,Murata / Yageo,0603 SMD,"X7R, 50 V, +/-10%",DVDD and VDD local supply decoupling (+3V3),MAX31865 Datasheet
+PT100 Ch 1,C23,1,100 nF,Murata / Yageo,0603 SMD,"X7R, 50 V, +/-10%",Differential EMI filter capacitor across RTDIN+ and RTDIN-,MAX31865 Datasheet
+PT100 Ch 1,J3,1,MKDS-1.5-4,Phoenix Contact,4-pin 5.0 mm THT,"17.5 A, 400 V screw terminal","PT100 Ch 1 field connector (F_1+, S_1+, S_1-, F_1-)",Phoenix Contact MKDS-1.5-4
+4-20 mA Ch 1,U6,1,TPS26610DDFR,Texas Instruments,TSOT-23-8,"+/-50 V op (+/-55 V abs), 32 mA typ / 40 mA max limit (MODE=GND)","Active 4-20 mA loop protector and reverse-polarity blocker",https://www.ti.com/lit/ds/symlink/tps2661.pdf
+4-20 mA Ch 1,U5 (shared),1,ADS1118IDGST,Texas Instruments,VSSOP-10,"16-bit 860 SPS, +/-2.048 V FSR PGA, 150 uA typ IDD","Shared differential delta-sigma ADC (AIN0-AIN1 for Ch 1; AIN2-AIN3 for Ch 2)",https://www.ti.com/lit/gpn/ADS1118
+4-20 mA Ch 1,R9,1,100 ohm,Vishay / Yageo (Thin-Film),0805 SMD,"+/-0.1%, +/-15 ppm/C, 0.125 W","Precision current-sense shunt (0.400 V @ 4 mA to 2.000 V @ 20 mA)",SBAS457F / SLVSFE3C
+4-20 mA Ch 1,D6,1,ESD9B5.0ST5G,onsemi,SOD-923,"VRWM=5.0 V, VBR>=5.8 V, +/-18 kV IEC 61000-4-2","Bidirectional ESD clamp (Rev 1.1 note: relocate from IN1+ to I1+)",https://www.onsemi.com/pub/Collateral/ESD9B-D.PDF
+4-20 mA Ch 1,C10 (shared),1,100 nF,Murata / Yageo,0603 SMD,"X7R, 50 V, +/-10%",ADS1118 VDD local decoupling (+3V3),https://www.ti.com/lit/gpn/ADS1118
+4-20 mA Ch 1,J1 (2 pins of 4),0.5,MKDS-1.5-4,Phoenix Contact,4-pin 5.0 mm THT,"17.5 A, 400 V screw terminal","Shared 4-20 mA field terminal (Pin 1=IN1+, Pin 2=GND)",Phoenix Contact MKDS-1.5-4

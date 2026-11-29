@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e3a5f"/>
+    </marker>
+    <marker id="arr-pwr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+    <marker id="arr-spi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <filter id="sh" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="1.8" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1120" height="620" fill="#ffffff" rx="8"/>
+
+  <!-- Title bar -->
+  <rect x="16" y="12" width="1088" height="38" rx="6" fill="#0f2942"/>
+  <text x="30" y="36" fill="#ffffff" font-size="14.5" font-weight="700" letter-spacing="0.3">SYSTEM BLOCK DIAGRAM — 4-CHANNEL SUBSTATION DATA ACQUISITION BOARD (REV 1.0)</text>
+  <text x="1088" y="35" fill="#93c5fd" font-size="11" font-weight="600" text-anchor="end">24 V DC Supply • −40 °C to +70 °C</text>
+
+  <!-- ZONE 1: POWER SUPPLY & PROTECTION -->
+  <rect x="16" y="60" width="1088" height="148" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.3" stroke-dasharray="5,3"/>
+  <text x="28" y="78" fill="#92400e" font-size="11" font-weight="700">POWER SUPPLY &amp; INPUT PROTECTION STAGE (24 V DC → 5.0 V → 3.3 V)</text>
+
+  <!-- J2 Terminal -->
+  <rect x="28" y="90" width="146" height="96" rx="6" fill="#ffffff" stroke="#d97706" stroke-width="1.5" filter="url(#sh)"/>
+  <text x="101" y="109" fill="#92400e" font-size="11.5" font-weight="700" text-anchor="middle">J2: 24 V DC Input</text>
+  <text x="101" y="125" fill="#475569" font-size="9.5" text-anchor="middle">2-Pin Screw Terminal</text>
+  <text x="101" y="140" fill="#475569" font-size="9.5" text-anchor="middle">C2: 470 µF Bulk Cap</text>
+  <text x="101" y="155" fill="#475569" font-size="9.5" text-anchor="middle">D1 + R1 (4.7 kΩ) LED</text>
+  <text x="101" y="172" fill="#b45309" font-size="9" font-weight="600" text-anchor="middle">VCC (24 V Nom)</text>
+
+  <!-- Q1 + D2 Protection -->
+  <rect x="206" y="90" width="176" height="96" rx="6" fill="#ffffff" stroke="#d97706" stroke-width="1.5" filter="url(#sh)"/>
+  <text x="294" y="109" fill="#92400e" font-size="11.5" font-weight="700" text-anchor="middle">Reverse &amp; Surge Prot.</text>
+  <text x="294" y="126" fill="#1e293b" font-size="9.8" font-weight="600" text-anchor="middle">Q1: AO3401A P-FET</text>
+  <text x="294" y="140" fill="#475569" font-size="9.3" text-anchor="middle">R2/R3: 100 kΩ Divider</text>
+  <text x="294" y="156" fill="#1e293b" font-size="9.8" font-weight="600" text-anchor="middle">D2: SMAJ24A (400 W TVS)</text>
+  <text x="294" y="171" fill="#475569" font-size="9.2" text-anchor="middle">Clamps V_C = 38.9 V @ 10.3 A</text>
+
+  <!-- U1 Buck -->
+  <rect x="416" y="90" width="212" height="96" rx="6" fill="#ffffff" stroke="#d97706" stroke-width="1.5" filter="url(#sh)"/>
+  <text x="522" y="109" fill="#92400e" font-size="11.5" font-weight="700" text-anchor="middle">24 V → 5 V Buck Stage</text>
+  <text x="522" y="126" fill="#1e293b" font-size="10" font-weight="700" text-anchor="middle">U1: LMR16030PDDAR (60V, 3A)</text>
+  <text x="522" y="141" fill="#475569" font-size="9.3" text-anchor="middle">f_SW = 500 kHz (R4 = 49.9 kΩ)</text>
+  <text x="522" y="155" fill="#475569" font-size="9.3" text-anchor="middle">L1 = 8.2 µH, D3 = 1N5822, C7/C8</text>
+  <text x="522" y="171" fill="#b45309" font-size="9.3" font-weight="600" text-anchor="middle">V_OUT = 4.96 V (R5/R6 = 100k/17.8k)</text>
+
+  <!-- U2 LDO -->
+  <rect x="662" y="90" width="210" height="96" rx="6" fill="#ffffff" stroke="#d97706" stroke-width="1.5" filter="url(#sh)"/>
+  <text x="767" y="109" fill="#92400e" font-size="11.5" font-weight="700" text-anchor="middle">5 V → 3.3 V Low-Noise LDO</text>
+  <text x="767" y="126" fill="#1e293b" font-size="10" font-weight="700" text-anchor="middle">U2: TPS7A2033PDBVR (300 mA)</text>
+  <text x="767" y="141" fill="#475569" font-size="9.3" text-anchor="middle">7 µV_RMS Noise • 95 dB PSRR @ 1 kHz</text>
+  <text x="767" y="155" fill="#475569" font-size="9.3" text-anchor="middle">C5 = 1 µF In, C9 = 1 µF Out</text>
+  <text x="767" y="171" fill="#b45309" font-size="9.3" font-weight="600" text-anchor="middle">+3V3 Plane (In2.Cu)</text>
+
+  <!-- Rail Distribution Summary -->
+  <rect x="904" y="90" width="186" height="96" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.3"/>
+  <text x="997" y="110" fill="#92400e" font-size="11" font-weight="700" text-anchor="middle">+3V3 System Rail</text>
+  <text x="916" y="128" fill="#334155" font-size="9.5">• U4: STM32G431CBT6 (VDD/VDDA)</text>
+  <text x="916" y="143" fill="#334155" font-size="9.5">• U7, U8: 2× MAX31865xAP</text>
+  <text x="916" y="158" fill="#334155" font-size="9.5">• U5: ADS1118IDGST (ADC)</text>
+  <text x="916" y="173" fill="#334155" font-size="9.5">• U3, U6: 2× TPS26610 (+VS)</text>
+
+  <!-- Power Arrows -->
+  <line x1="174" y1="138" x2="203" y2="138" stroke="#b45309" stroke-width="2" marker-end="url(#arr-pwr)"/>
+  <line x1="382" y1="138" x2="413" y2="138" stroke="#b45309" stroke-width="2" marker-end="url(#arr-pwr)"/>
+  <text x="398" y="131" fill="#92400e" font-size="8.5" font-weight="700" text-anchor="middle">VCCR</text>
+  <line x1="628" y1="138" x2="659" y2="138" stroke="#b45309" stroke-width="2" marker-end="url(#arr-pwr)"/>
+  <text x="644" y="131" fill="#92400e" font-size="8.5" font-weight="700" text-anchor="middle">+5V</text>
+  <line x1="872" y1="138" x2="901" y2="138" stroke="#b45309" stroke-width="2" marker-end="url(#arr-pwr)"/>
+  <text x="887" y="131" fill="#92400e" font-size="8.5" font-weight="700" text-anchor="middle">+3V3</text>
+
+  <!-- ZONE 2: PT100 CHANNELS (TOP-LEFT / MID) -->
+  <rect x="16" y="220" width="726" height="158" rx="8" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.3"/>
+  <text x="28" y="238" fill="#0369a1" font-size="11" font-weight="700">PT100 RTD TEMPERATURE CHANNELS (2× CHANNELS: 0 °C TO +150 °C PROCESS)</text>
+
+  <!-- J3 PT100 Ch1 -->
+  <rect x="28" y="249" width="154" height="54" rx="5" fill="#ffffff" stroke="#0284c7" stroke-width="1.3" filter="url(#sh)"/>
+  <text x="105" y="266" fill="#0369a1" font-size="10.5" font-weight="700" text-anchor="middle">J3: PT100 Ch 1</text>
+  <text x="105" y="281" fill="#475569" font-size="9" text-anchor="middle">4-Pin Screw Terminal</text>
+  <text x="105" y="294" fill="#334155" font-size="8.8" text-anchor="middle">F_1+, S_1+, S_1−, F_1−</text>
+
+  <!-- J4 PT100 Ch2 -->
+  <rect x="28" y="313" width="154" height="54" rx="5" fill="#ffffff" stroke="#0284c7" stroke-width="1.3" filter="url(#sh)"/>
+  <text x="105" y="330" fill="#0369a1" font-size="10.5" font-weight="700" text-anchor="middle">J4: PT100 Ch 2</text>
+  <text x="105" y="345" fill="#475569" font-size="9" text-anchor="middle">4-Pin Screw Terminal</text>
+  <text x="105" y="358" fill="#334155" font-size="8.8" text-anchor="middle">F_2+, S_2+, S_2−, F_2−</text>
+
+  <!-- Filtering & 2W/4W Config -->
+  <rect x="216" y="249" width="170" height="118" rx="5" fill="#ffffff" stroke="#0284c7" stroke-width="1.3" filter="url(#sh)"/>
+  <text x="301" y="268" fill="#0369a1" font-size="10.5" font-weight="700" text-anchor="middle">Input Filter &amp; Mode Config</text>
+  <text x="301" y="285" fill="#334155" font-size="9.3" text-anchor="middle">C23, C24: 100 nF Differential</text>
+  <text x="301" y="299" fill="#475569" font-size="9" text-anchor="middle">(EMI / RF Noise Filtering)</text>
+  <line x1="230" y1="308" x2="372" y2="308" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="301" y="323" fill="#334155" font-size="9.3" text-anchor="middle">R10, R14 (Ch1) / R11, R15 (Ch2)</text>
+  <text x="301" y="337" fill="#475569" font-size="8.8" text-anchor="middle">0 Ω Fitted = 2-Wire Mode</text>
+  <text x="301" y="350" fill="#475569" font-size="8.8" text-anchor="middle">DNP (Open) = 4-Wire Kelvin</text>
+
+  <!-- U7 & U8 MAX31865 -->
+  <rect x="422" y="249" width="306" height="118" rx="5" fill="#ffffff" stroke="#0284c7" stroke-width="1.5" filter="url(#sh)"/>
+  <text x="575" y="268" fill="#0369a1" font-size="11" font-weight="700" text-anchor="middle">U7, U8: Dual MAX31865xAP (SSOP-20)</text>
+  <text x="575" y="285" fill="#1e293b" font-size="9.5" font-weight="600" text-anchor="middle">15-Bit Ratiometric ΔΣ RTD-to-Digital Converter</text>
+  <text x="575" y="302" fill="#334155" font-size="9.2" text-anchor="middle">R_REF: R12, R13 = 400 Ω (±0.1%, 15 ppm/°C)</text>
+  <text x="575" y="318" fill="#334155" font-size="9.2" text-anchor="middle">Internal ±45 V Input Protection • 82 dB 50/60 Hz Notch</text>
+  <text x="575" y="335" fill="#0f766e" font-size="9" font-weight="600" text-anchor="middle">SPI: ~CS_1 (PA4), ~CS_2 (PB2) • ~DRDY_1 (PB0), ~DRDY_2 (PB1)</text>
+  <text x="575" y="352" fill="#475569" font-size="8.8" text-anchor="middle">C19–C22: 100 nF VDD / DVDD Decoupling</text>
+
+  <line x1="182" y1="276" x2="213" y2="276" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#arr)"/>
+  <line x1="182" y1="340" x2="213" y2="340" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#arr)"/>
+  <line x1="386" y1="280" x2="419" y2="280" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#arr)"/>
+  <line x1="386" y1="336" x2="419" y2="336" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#arr)"/>
+
+  <!-- ZONE 3: 4-20 mA CHANNELS (BOTTOM-LEFT / MID) -->
+  <rect x="16" y="390" width="726" height="156" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.3"/>
+  <text x="28" y="408" fill="#15803d" font-size="11" font-weight="700">4–20 mA CURRENT-LOOP CHANNELS (2× CHANNELS: 0.400 V TO 2.000 V)</text>
+
+  <!-- J1 Terminal -->
+  <rect x="28" y="420" width="154" height="114" rx="5" fill="#ffffff" stroke="#16a34a" stroke-width="1.3" filter="url(#sh)"/>
+  <text x="105" y="440" fill="#15803d" font-size="10.8" font-weight="700" text-anchor="middle">J1: 4–20 mA Inputs</text>
+  <text x="105" y="456" fill="#475569" font-size="9" text-anchor="middle">4-Pin Screw Terminal</text>
+  <text x="105" y="476" fill="#1e293b" font-size="9.3" font-weight="600" text-anchor="middle">Pin 1: IN1+ | Pin 2: GND</text>
+  <text x="105" y="493" fill="#1e293b" font-size="9.3" font-weight="600" text-anchor="middle">Pin 3: IN2+ | Pin 4: GND</text>
+  <text x="105" y="514" fill="#475569" font-size="8.7" text-anchor="middle">D6 (Ch1), D4 (Ch2):</text>
+  <text x="105" y="526" fill="#475569" font-size="8.7" text-anchor="middle">ESD9B5.0ST5G Clamps</text>
+
+  <!-- U6 & U3 TPS26610 -->
+  <rect x="216" y="420" width="212" height="114" rx="5" fill="#ffffff" stroke="#16a34a" stroke-width="1.5" filter="url(#sh)"/>
+  <text x="322" y="440" fill="#15803d" font-size="10.8" font-weight="700" text-anchor="middle">U6, U3: Dual TPS26610DDFR</text>
+  <text x="322" y="457" fill="#1e293b" font-size="9.4" font-weight="600" text-anchor="middle">Active 4–20 mA Loop Protectors</text>
+  <text x="322" y="475" fill="#334155" font-size="9.1" text-anchor="middle">±50 V Operating (±55 V Abs Max)</text>
+  <text x="322" y="491" fill="#334155" font-size="9.1" text-anchor="middle">Reverse Polarity Blocking (&lt;1 µA)</text>
+  <text x="322" y="507" fill="#334155" font-size="9.1" text-anchor="middle">MODE = GND: 32 mA typ / 40 mA max</text>
+  <text x="322" y="523" fill="#15803d" font-size="9" font-weight="600" text-anchor="middle">Shunts: R9, R7 = 100 Ω (±0.1%, 15 ppm/°C)</text>
+
+  <!-- U5 ADS1118 -->
+  <rect x="464" y="420" width="264" height="114" rx="5" fill="#ffffff" stroke="#16a34a" stroke-width="1.5" filter="url(#sh)"/>
+  <text x="596" y="440" fill="#15803d" font-size="11" font-weight="700" text-anchor="middle">U5: ADS1118IDGST (VSSOP-10)</text>
+  <text x="596" y="457" fill="#1e293b" font-size="9.4" font-weight="600" text-anchor="middle">16-Bit 860 SPS ΔΣ ADC (Internal Ref)</text>
+  <text x="596" y="475" fill="#334155" font-size="9.1" text-anchor="middle">Ch1: AIN0 (I1+) − AIN1 (GND) = 0.400–2.000 V</text>
+  <text x="596" y="491" fill="#334155" font-size="9.1" text-anchor="middle">Ch2: AIN2 (I2+) − AIN3 (GND) = 0.400–2.000 V</text>
+  <text x="596" y="507" fill="#334155" font-size="9.1" text-anchor="middle">PGA = ±2.048 V FSR (62.5 µV/LSB) • C10 = 100 nF</text>
+  <text x="596" y="523" fill="#0f766e" font-size="9" font-weight="600" text-anchor="middle">SPI: ~CS_3 (PB3) • DOUT/~DRDY (MISO)</text>
+
+  <line x1="182" y1="477" x2="213" y2="477" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#arr)"/>
+  <line x1="428" y1="477" x2="461" y2="477" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#arr)"/>
+  <text x="445" y="469" fill="#15803d" font-size="8.5" font-weight="700" text-anchor="middle">I1+/I2+</text>
+
+  <!-- ZONE 4: MICROCONTROLLER & HOST INTERFACES (RIGHT) -->
+  <rect x="762" y="220" width="342" height="326" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.4"/>
+  <text x="933" y="239" fill="#0f172a" font-size="11" font-weight="700" text-anchor="middle">MCU CONTROLLER &amp; INTERFACES</text>
+
+  <!-- U4 STM32 -->
+  <rect x="778" y="252" width="310" height="148" rx="6" fill="#ffffff" stroke="#1e3a5f" stroke-width="1.6" filter="url(#sh)"/>
+  <text x="933" y="272" fill="#0f2942" font-size="12" font-weight="700" text-anchor="middle">U4: STM32G431CBT6 (LQFP-48)</text>
+  <text x="933" y="288" fill="#475569" font-size="9.5" text-anchor="middle">Arm Cortex-M4 up to 170 MHz • 128 KB Flash</text>
+  <line x1="792" y1="297" x2="1074" y2="297" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="792" y="313" fill="#0f766e" font-size="9.5" font-weight="700">SPI1 Master Bus:</text>
+  <text x="792" y="328" fill="#334155" font-size="9.2">PA5 (SCK), PA6 (MISO), PA7 (MOSI)</text>
+  <text x="792" y="343" fill="#334155" font-size="9.2">CS: PA4 (~CS_1), PB2 (~CS_2), PB3 (~CS_3)</text>
+  <text x="792" y="358" fill="#334155" font-size="9.2">IRQ: PB0 (~DRDY_1), PB1 (~DRDY_2)</text>
+  <text x="792" y="375" fill="#475569" font-size="9">Decoupling: C11, C13, C15 (100 nF), C16, C17 (4.7 µF)</text>
+  <text x="792" y="390" fill="#475569" font-size="9">Clock: X1 48 MHz HSE (PF0/PF1) + C12, C18</text>
+
+  <!-- J5 SWD & Reset/Boot -->
+  <rect x="778" y="412" width="150" height="118" rx="5" fill="#ffffff" stroke="#475569" stroke-width="1.2" filter="url(#sh)"/>
+  <text x="853" y="431" fill="#1e293b" font-size="10.2" font-weight="700" text-anchor="middle">Debug &amp; Control</text>
+  <text x="788" y="449" fill="#334155" font-size="9">J5: 5-Pin SWD Header</text>
+  <text x="788" y="463" fill="#475569" font-size="8.6">(3V3, SWDIO, SWCLK,</text>
+  <text x="788" y="475" fill="#475569" font-size="8.6">NRST, GND)</text>
+  <text x="788" y="494" fill="#334155" font-size="9">SW1: NRST + D5 ESD</text>
+  <text x="788" y="508" fill="#475569" font-size="8.6">(ESDALC6V1-1U2, C14)</text>
+  <text x="788" y="522" fill="#334155" font-size="9">SW2: BOOT0 (R8 10 kΩ)</text>
+
+  <!-- J6 UART -->
+  <rect x="938" y="412" width="150" height="118" rx="5" fill="#ffffff" stroke="#475569" stroke-width="1.2" filter="url(#sh)"/>
+  <text x="1013" y="431" fill="#1e293b" font-size="10.2" font-weight="700" text-anchor="middle">Host Telemetry</text>
+  <text x="1013" y="451" fill="#334155" font-size="9.5" font-weight="600" text-anchor="middle">J6: 4-Pin UART</text>
+  <text x="1013" y="468" fill="#475569" font-size="9" text-anchor="middle">PA9 → UART_TX</text>
+  <text x="1013" y="483" fill="#475569" font-size="9" text-anchor="middle">PA10 ← UART_RX</text>
+  <text x="1013" y="498" fill="#475569" font-size="9" text-anchor="middle">+3V3, GND</text>
+  <text x="1013" y="518" fill="#0f766e" font-size="8.6" font-weight="600" text-anchor="middle">Modbus / SCADA / Debug</text>
+
+  <!-- SPI Connections from U7/U8 and U5 to U4 -->
+  <path d="M 728 308 L 775 308" stroke="#0f766e" stroke-width="2" marker-end="url(#arr-spi)" marker-start="url(#arr-spi)"/>
+  <path d="M 728 477 L 750 477 L 750 335 L 775 335" fill="none" stroke="#0f766e" stroke-width="2" marker-end="url(#arr-spi)" marker-start="url(#arr-spi)"/>
+
+  <!-- BOTTOM BANNER: 4-LAYER PCB STACKUP -->
+  <rect x="16" y="558" width="1088" height="48" rx="6" fill="#1e293b"/>
+  <text x="30" y="578" fill="#f8fafc" font-size="11" font-weight="700">4-LAYER PCB IMPLEMENTATION (94.0 × 63.3 mm, 1.60 mm FR4, 1 oz Copper, 4× Mounting Holes H1–H4):</text>
+  <text x="30" y="595" fill="#cbd5e1" font-size="10">L1 (F.Cu): Components + Signal Routing + GND Pour  |  L2 (In1.Cu): Continuous Solid GND Plane  |  L3 (In2.Cu): +3V3 Power Plane  |  L4 (B.Cu): Signals + GND Pour</text>
+</svg>
