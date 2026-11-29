@@ -10642,7 +10642,7 @@
 			(uuid "bab34337-a345-4268-965a-8bd8bad1e3f8")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "U7")
 					(unit 1)
@@ -10723,7 +10723,7 @@
 			(uuid "e7e08fa8-a5f2-45de-80ee-704d6773c72f")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "C17")
 					(unit 1)
@@ -10800,7 +10800,7 @@
 			(uuid "862c4266-3cdb-4f62-847f-f653abb2a69e")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR068")
 					(unit 1)
@@ -10882,7 +10882,7 @@
 			(uuid "dc190c1b-a1ca-4228-96bb-2bab98d84010")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "R9")
 					(unit 1)
@@ -10961,7 +10961,7 @@
 			(uuid "df12e1b0-2dc9-4068-81f4-fd72685eed1e")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR022")
 					(unit 1)
@@ -11164,7 +11164,7 @@
 			(uuid "0c5879d0-831b-4e87-b4b5-ade23ed6f2d2")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "U5")
 					(unit 1)
@@ -11245,7 +11245,7 @@
 			(uuid "f0cd0dcc-4e6f-4e25-9602-e08b8dd728db")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "C24")
 					(unit 1)
@@ -11324,7 +11324,7 @@
 			(uuid "540623af-43cf-4631-8619-818e1ca2b236")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR027")
 					(unit 1)
@@ -11401,7 +11401,7 @@
 			(uuid "1ab3582b-c63c-46b8-bb7a-3a964086fda1")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR058")
 					(unit 1)
@@ -11483,7 +11483,7 @@
 			(uuid "08a2a9c1-b448-446e-b4cb-d4b06d547eda")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "C11")
 					(unit 1)
@@ -11562,7 +11562,7 @@
 			(uuid "6edc16bf-378e-4160-80ea-e320110ac2fa")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR08")
 					(unit 1)
@@ -11639,7 +11639,7 @@
 			(uuid "0e30850c-d7c9-4fb7-9e8f-3255291a0c07")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR017")
 					(unit 1)
@@ -11720,7 +11720,7 @@
 			(uuid "2e808046-3b67-4325-ae90-b96b9f8f462b")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "C8")
 					(unit 1)
@@ -11798,7 +11798,7 @@
 			(uuid "85368835-b40b-4174-9b3e-98fb06862ad3")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR019")
 					(unit 1)
@@ -11876,7 +11876,7 @@
 			(uuid "7da2e3f4-ed17-4132-bb4b-0f507eb2c14f")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR077")
 					(unit 1)
@@ -11955,7 +11955,7 @@
 			(uuid "241434d5-9da9-454d-adb7-c731fc7bfab0")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR045")
 					(unit 1)
@@ -12034,7 +12034,7 @@
 			(uuid "f063342d-5854-43e2-86be-0e4f73462441")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR041")
 					(unit 1)
@@ -12113,7 +12113,7 @@
 			(uuid "8af9d859-bb43-40b2-bc5c-633b39d957af")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "R14")
 					(unit 1)
@@ -12195,7 +12195,7 @@
 			(uuid "3b73b875-206a-45f4-9cec-37c6c1cf3f5a")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "C14")
 					(unit 1)
@@ -12386,7 +12386,7 @@
 			(uuid "9e2ec5d8-d514-4fd9-9f33-4bd5de0be147")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "C5")
 					(unit 1)
@@ -12465,7 +12465,7 @@
 			(uuid "b680326b-505e-42d7-908f-2593e5d98dd0")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR046")
 					(unit 1)
@@ -12544,7 +12544,7 @@
 			(uuid "3d59ec8b-9843-41a7-827e-50ddc0ca91f4")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR067")
 					(unit 1)
@@ -12622,7 +12622,7 @@
 			(uuid "e528cdaf-62ce-4800-88a4-a32ee236f62e")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR015")
 					(unit 1)
@@ -12701,7 +12701,7 @@
 			(uuid "7dc0cf20-f532-400c-a27d-6d992a0cf81b")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR065")
 					(unit 1)
@@ -12782,7 +12782,7 @@
 			(uuid "8ee7121d-592e-4ec7-8480-ec75dfd7ebe8")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "C1")
 					(unit 1)
@@ -12861,7 +12861,7 @@
 			(uuid "103dfa3e-90ca-4a6b-b320-126cc2b9c741")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR072")
 					(unit 1)
@@ -12943,7 +12943,7 @@
 			(uuid "ec4dd97e-316d-4a5c-ae70-ec77b2c9fbe1")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "R12")
 					(unit 1)
@@ -13022,7 +13022,7 @@
 			(uuid "f426ab0f-01e6-40b3-824c-e01ef2c502c1")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR02")
 					(unit 1)
@@ -13103,7 +13103,7 @@
 			(uuid "7494a7aa-4150-4a67-8f8a-cce5b6e316fb")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "C12")
 					(unit 1)
@@ -13182,7 +13182,7 @@
 			(uuid "5d6b6235-5479-43ea-b0e5-4b849fd17eb8")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR073")
 					(unit 1)
@@ -13261,7 +13261,7 @@
 			(uuid "8848644b-4f1d-45e9-94e9-e2e3192a4857")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR044")
 					(unit 1)
@@ -13342,7 +13342,7 @@
 			(uuid "9543fa83-5f8a-4c22-ba94-6ec359280387")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "D6")
 					(unit 1)
@@ -13420,7 +13420,7 @@
 			(uuid "65bc8f84-ded4-4167-bcbd-11967f8fc652")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR050")
 					(unit 1)
@@ -13500,7 +13500,7 @@
 			(uuid "22a440d4-0712-4c6b-bac4-d82e627bdc45")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "L1")
 					(unit 1)
@@ -13581,7 +13581,7 @@
 			(uuid "1ccd62f8-29b5-4921-805b-3b42ee1c3af2")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "C23")
 					(unit 1)
@@ -13660,7 +13660,7 @@
 			(uuid "0cce8c86-e8d0-4aa2-aa27-8495f88c7414")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR023")
 					(unit 1)
@@ -13741,7 +13741,7 @@
 			(uuid "36cf877d-5eaf-4aa4-a368-f4b2d35a1286")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "C21")
 					(unit 1)
@@ -13925,7 +13925,7 @@
 			(uuid "033f0747-e3d2-4081-a4db-78e5d549e91e")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "U6")
 					(unit 1)
@@ -14004,7 +14004,7 @@
 			(uuid "5809cfcc-0b03-4392-a038-00ef65e73f82")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "R11")
 					(unit 1)
@@ -14083,7 +14083,7 @@
 			(uuid "ce639412-bbba-4f08-a06a-4f9963625095")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR016")
 					(unit 1)
@@ -14267,7 +14267,7 @@
 			(uuid "cd2aa837-9255-4531-820a-90e4d90417cb")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "U3")
 					(unit 1)
@@ -14349,7 +14349,7 @@
 			(uuid "18705e08-eb7c-4e6c-bb0a-7a893466905c")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "D3")
 					(unit 1)
@@ -14430,7 +14430,7 @@
 			(uuid "19e400ca-ee5b-4b3a-97b8-04787735f325")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "C18")
 					(unit 1)
@@ -14512,7 +14512,7 @@
 			(uuid "a3b8ba41-c5c3-4dbe-99b6-717589bca0ba")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "R13")
 					(unit 1)
@@ -14591,7 +14591,7 @@
 			(uuid "e2fbff91-008e-4044-97bd-bdadd1cc705c")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR013")
 					(unit 1)
@@ -14780,7 +14780,7 @@
 			(uuid "330a9ecd-6905-44f0-8e96-301dad34d398")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "R2")
 					(unit 1)
@@ -14859,7 +14859,7 @@
 			(uuid "5fc9b88a-b876-445a-b02c-d341dae93e9e")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#FLG03")
 					(unit 1)
@@ -14936,7 +14936,7 @@
 			(uuid "5e220f0f-7dce-433d-9b81-751192d922f1")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR070")
 					(unit 1)
@@ -15015,7 +15015,7 @@
 			(uuid "ff08fca3-9496-4c4b-80b5-cc2b91a099a3")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR042")
 					(unit 1)
@@ -15094,7 +15094,7 @@
 			(uuid "d33cbe39-39c6-4d7c-b7ae-7ec9eec150cd")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR051")
 					(unit 1)
@@ -15175,7 +15175,7 @@
 			(uuid "80e00e39-18f7-48dc-a9a6-b159227e1423")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "D4")
 					(unit 1)
@@ -15350,7 +15350,7 @@
 			(uuid "16c26594-a819-427d-b0a4-6e1ca1c70c2d")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "U2")
 					(unit 1)
@@ -15541,7 +15541,7 @@
 			(uuid "4e3d45eb-a35e-4a5a-ba7c-3ef6bde87b8f")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "C2")
 					(unit 1)
@@ -15620,7 +15620,7 @@
 			(uuid "b7fde637-ae9f-4e87-b7f0-d90947aed17f")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR075")
 					(unit 1)
@@ -15699,7 +15699,7 @@
 			(uuid "babe4532-4f25-4980-a5a1-913ea8b009d7")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR043")
 					(unit 1)
@@ -15778,7 +15778,7 @@
 			(uuid "e5455ec0-7922-4e81-ab35-89077efe3db2")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR047")
 					(unit 1)
@@ -15857,7 +15857,7 @@
 			(uuid "b1706707-30f8-42f9-af86-24dad892b583")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR069")
 					(unit 1)
@@ -16057,7 +16057,7 @@
 			(uuid "eeda24e6-3bf4-44d9-a10b-181c5c6028b1")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "D1")
 					(unit 1)
@@ -16139,7 +16139,7 @@
 			(uuid "c4b4c71e-09e5-4252-9107-4bb804ceae15")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "R8")
 					(unit 1)
@@ -16218,7 +16218,7 @@
 			(uuid "2e3e2f4b-7e4f-4b3b-9d8b-06574aca0f72")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "H1")
 					(unit 1)
@@ -16297,7 +16297,7 @@
 			(uuid "b8492900-5d93-4098-865d-19eeba8ddbca")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "R15")
 					(unit 1)
@@ -16376,7 +16376,7 @@
 			(uuid "c7009f9d-712d-452b-a890-2ea8351ce43c")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR021")
 					(unit 1)
@@ -16455,7 +16455,7 @@
 			(uuid "315617ca-eec0-48f3-a342-5937ca125ba3")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR040")
 					(unit 1)
@@ -16534,7 +16534,7 @@
 			(uuid "9df58336-55e0-45d3-a9ab-2cc53e9b554c")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR074")
 					(unit 1)
@@ -16611,7 +16611,7 @@
 			(uuid "6452c38a-c091-4b3b-adcb-5f24935621d5")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR014")
 					(unit 1)
@@ -16699,7 +16699,7 @@
 			(uuid "df2294e6-6bc0-4dec-9097-4cf9582fcac7")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "J6")
 					(unit 1)
@@ -16781,7 +16781,7 @@
 			(uuid "03886e01-2a07-4c52-afee-d1d238b651a4")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "R7")
 					(unit 1)
@@ -16863,7 +16863,7 @@
 			(uuid "84fb2512-e5b6-407c-8d99-f2e49944efcd")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "R5")
 					(unit 1)
@@ -16942,7 +16942,7 @@
 			(uuid "bb4e3199-35ef-48e0-ae88-45bc3d0381bb")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR020")
 					(unit 1)
@@ -17021,7 +17021,7 @@
 			(uuid "4bbbc79d-ce89-4798-bed9-14779686936e")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR048")
 					(unit 1)
@@ -17102,7 +17102,7 @@
 			(uuid "eec1fe76-2181-4a08-9859-5beaa63e6da8")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "C4")
 					(unit 1)
@@ -17181,7 +17181,7 @@
 			(uuid "0d958115-fc3c-4178-92b8-72f8e04e2dec")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR063")
 					(unit 1)
@@ -17259,7 +17259,7 @@
 			(uuid "10592fae-a23d-4af9-bf26-25f694acc75f")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR011")
 					(unit 1)
@@ -17448,7 +17448,7 @@
 			(uuid "cff1700a-0c50-4526-a25c-87df6b3c582c")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "R3")
 					(unit 1)
@@ -17527,7 +17527,7 @@
 			(uuid "f196ab94-2bd5-4d3f-bd58-fd32831e6247")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR07")
 					(unit 1)
@@ -17606,7 +17606,7 @@
 			(uuid "7c67ad7c-8122-4bd5-9a25-dc2456019296")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "J2")
 					(unit 1)
@@ -17685,7 +17685,7 @@
 			(uuid "6513907e-d71d-44e0-a8a0-da79c6aaebbe")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR035")
 					(unit 1)
@@ -17762,7 +17762,7 @@
 			(uuid "8c22c80b-19c3-4aac-809b-f7c70b290ec4")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR076")
 					(unit 1)
@@ -17841,7 +17841,7 @@
 			(uuid "c0df2bfd-08fa-4cce-b56e-e29d255824cd")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR06")
 					(unit 1)
@@ -17919,7 +17919,7 @@
 			(uuid "596e3436-816a-45f8-82e2-2c8d21421b03")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR04")
 					(unit 1)
@@ -17998,7 +17998,7 @@
 			(uuid "9c718c65-7073-44c5-96c7-fd4608b61258")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR025")
 					(unit 1)
@@ -18079,7 +18079,7 @@
 			(uuid "b1e57494-d39b-45ed-828f-e86d5224fde6")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "C15")
 					(unit 1)
@@ -18158,7 +18158,7 @@
 			(uuid "4f022d38-84db-4905-960a-023ab452901e")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR052")
 					(unit 1)
@@ -18237,7 +18237,7 @@
 			(uuid "7f8381a4-a716-4a1d-8f23-3a62339ff7e7")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR057")
 					(unit 1)
@@ -18316,7 +18316,7 @@
 			(uuid "eec283ba-f205-4031-8509-cb2241d831e1")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#FLG02")
 					(unit 1)
@@ -18395,7 +18395,7 @@
 			(uuid "241fb916-c4dd-469c-8aaa-3ac5225851c3")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR039")
 					(unit 1)
@@ -18474,7 +18474,7 @@
 			(uuid "af5bc335-b351-4d1f-bee0-f83ae3b8b7f3")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR066")
 					(unit 1)
@@ -18610,7 +18610,7 @@
 			(uuid "5d450a81-c2d1-40a0-b33d-e7338ebd47b0")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "U8")
 					(unit 1)
@@ -18774,7 +18774,7 @@
 			(uuid "babd6bbe-ab2c-40eb-b516-a7b4e58e1e88")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "U1")
 					(unit 1)
@@ -18852,7 +18852,7 @@
 			(uuid "6564a704-f48e-46d9-83d1-b4be00db9f0d")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR01")
 					(unit 1)
@@ -18930,7 +18930,7 @@
 			(uuid "68e32223-aa15-4add-aba3-6099cc6d4555")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR018")
 					(unit 1)
@@ -19017,7 +19017,7 @@
 			(uuid "1ffebf62-0d5b-466a-9664-ec9ca75a2ebb")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "J1")
 					(unit 1)
@@ -19098,7 +19098,7 @@
 			(uuid "838de154-c7e6-48ee-b242-2b5c9252f807")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "C19")
 					(unit 1)
@@ -19177,7 +19177,7 @@
 			(uuid "815127d5-bec4-4f33-bbe9-09935a7f3afc")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR031")
 					(unit 1)
@@ -19256,7 +19256,7 @@
 			(uuid "caeb2b8a-8b8d-44a2-99e0-1292de949e83")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR064")
 					(unit 1)
@@ -19334,7 +19334,7 @@
 			(uuid "6f89358b-68ad-4cdf-9b40-e47d7c06806d")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR029")
 					(unit 1)
@@ -19413,7 +19413,7 @@
 			(uuid "cf25a799-6744-4649-8ed6-7a9da8f65227")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR062")
 					(unit 1)
@@ -19494,7 +19494,7 @@
 			(uuid "e1dc55d0-6297-48b3-9e7a-76232e63cbb7")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "C7")
 					(unit 1)
@@ -19683,7 +19683,7 @@
 			(uuid "88ef938b-f3f0-40d2-9e97-c756b82bdefe")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "R1")
 					(unit 1)
@@ -19761,7 +19761,7 @@
 			(uuid "4d056075-eadb-453d-9df5-cfe7e97b27c0")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR05")
 					(unit 1)
@@ -19952,7 +19952,7 @@
 			(uuid "7c092042-751c-4d92-8ca9-9ddccdcd6c87")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "C9")
 					(unit 1)
@@ -20033,7 +20033,7 @@
 			(uuid "fd03764a-1223-49eb-9cc0-eaf36cf3132d")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "C22")
 					(unit 1)
@@ -20112,7 +20112,7 @@
 			(uuid "1f933944-df19-4518-b92a-6ef101015e2d")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR036")
 					(unit 1)
@@ -20190,7 +20190,7 @@
 			(uuid "c43037c9-7276-4b0b-a6e8-b639eeb519ce")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR028")
 					(unit 1)
@@ -20269,7 +20269,7 @@
 			(uuid "1ce41bec-7672-4262-ad0a-a39b6be07890")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR071")
 					(unit 1)
@@ -20348,7 +20348,7 @@
 			(uuid "e933a514-c253-4d7c-8c0f-4a8fbc7b9f7e")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR053")
 					(unit 1)
@@ -20509,7 +20509,7 @@
 			(uuid "3466530a-6698-49f8-9dfd-75863b680ae3")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "SW2")
 					(unit 1)
@@ -20586,7 +20586,7 @@
 			(uuid "36cf39f4-941c-440f-9954-0a99ec9273e8")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR060")
 					(unit 1)
@@ -20664,7 +20664,7 @@
 			(uuid "7a2852e5-e375-4421-9dfe-e646f606a035")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR03")
 					(unit 1)
@@ -20745,7 +20745,7 @@
 			(uuid "bd61a1a3-42e5-4e44-9f06-145aa560eda6")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "C10")
 					(unit 1)
@@ -20827,7 +20827,7 @@
 			(uuid "f42570aa-1072-41b7-b1f3-c587c22442cd")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "R6")
 					(unit 1)
@@ -20906,7 +20906,7 @@
 			(uuid "d8e3d975-6726-4808-b66e-c0e561c39d17")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR09")
 					(unit 1)
@@ -20993,7 +20993,7 @@
 			(uuid "4a194a4f-e16a-440e-a11a-4a3e59e3d409")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "J3")
 					(unit 1)
@@ -21321,7 +21321,7 @@
 			(uuid "e01441a4-3845-4ec2-9093-480c31ffc196")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "U4")
 					(unit 1)
@@ -21399,7 +21399,7 @@
 			(uuid "cc14a8d6-7aaf-49fe-95c2-6aafc994564e")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR049")
 					(unit 1)
@@ -21595,7 +21595,7 @@
 			(uuid "a2ca1f67-486f-474f-a699-df23c8571d7c")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "Q1")
 					(unit 1)
@@ -21676,7 +21676,7 @@
 			(uuid "d3bc8a36-1ac4-40a4-8a84-bd725ead3b3e")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "R4")
 					(unit 1)
@@ -21755,7 +21755,7 @@
 			(uuid "980b3502-81bf-4a65-afdf-32d9531fea72")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR059")
 					(unit 1)
@@ -21834,7 +21834,7 @@
 			(uuid "c86e2903-591d-4507-bb1c-48dd5fc02fcd")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#FLG01")
 					(unit 1)
@@ -21913,7 +21913,7 @@
 			(uuid "6337ca4b-612e-4870-8046-e3ac1440fea1")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR026")
 					(unit 1)
@@ -21992,7 +21992,7 @@
 			(uuid "285f7e17-c872-4e9b-b947-cb37d4b568d6")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "H3")
 					(unit 1)
@@ -22071,7 +22071,7 @@
 			(uuid "927ae82c-d519-4d1a-b8f3-50f05c9494a1")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#FLG04")
 					(unit 1)
@@ -22150,7 +22150,7 @@
 			(uuid "2dac31be-d00e-4724-a21e-12571a5b9e1a")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "H2")
 					(unit 1)
@@ -22227,7 +22227,7 @@
 			(uuid "8ba66b6a-ac6e-416d-beed-7605611a6ee5")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR056")
 					(unit 1)
@@ -22306,7 +22306,7 @@
 			(uuid "1e9a0c9d-8a36-4965-8992-27414e5470fa")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR061")
 					(unit 1)
@@ -22385,7 +22385,7 @@
 			(uuid "6d1ce629-daf1-4f6f-b531-2bebac68f729")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "H4")
 					(unit 1)
@@ -22464,7 +22464,7 @@
 			(uuid "a9c63d85-f317-4ba8-8627-281c60f30569")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR012")
 					(unit 1)
@@ -22545,7 +22545,7 @@
 			(uuid "c0f18cbc-f265-470e-a7e4-485f362930e3")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "C6")
 					(unit 1)
@@ -22635,7 +22635,7 @@
 			(uuid "5ad0808b-1c58-4a58-84fd-0471c30f5bd1")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "J5")
 					(unit 1)
@@ -22717,7 +22717,7 @@
 			(uuid "a072dba4-dbf2-45b9-9dc1-37e20b9c215d")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "C13")
 					(unit 1)
@@ -22795,7 +22795,7 @@
 			(uuid "d96f4807-042d-4a8b-81c5-63ea04a28faa")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR054")
 					(unit 1)
@@ -22874,7 +22874,7 @@
 			(uuid "62484a49-be6c-4c71-8957-691e6e478836")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR010")
 					(unit 1)
@@ -22953,7 +22953,7 @@
 			(uuid "f5ca4532-d1e5-4fc0-a77b-e6bb5609f983")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR037")
 					(unit 1)
@@ -23034,7 +23034,7 @@
 			(uuid "ec0ce9d0-350f-4b68-add4-caa236f4e6f2")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "C20")
 					(unit 1)
@@ -23121,7 +23121,7 @@
 			(uuid "c781cb68-ba89-4cb2-95ac-25401a35f716")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "J4")
 					(unit 1)
@@ -23200,7 +23200,7 @@
 			(uuid "28902105-7918-45cc-9793-bf94738a5e0a")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR033")
 					(unit 1)
@@ -23277,7 +23277,7 @@
 			(uuid "8016dbb1-f826-4b97-9ae0-35451fdcf01c")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR038")
 					(unit 1)
@@ -23356,7 +23356,7 @@
 			(uuid "61463797-3826-4fd5-bb2a-01ba58a641b6")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "R10")
 					(unit 1)
@@ -23435,7 +23435,7 @@
 			(uuid "9ac0bbbb-25c3-4ed2-a58f-e599b5893304")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR032")
 					(unit 1)
@@ -23514,7 +23514,7 @@
 			(uuid "9430204a-f169-443b-b7a1-bca789ab25d8")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR055")
 					(unit 1)
@@ -23595,7 +23595,7 @@
 			(uuid "e0cc54df-5034-4b22-bf18-0745448266b6")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "C16")
 					(unit 1)
@@ -23674,7 +23674,7 @@
 			(uuid "ce67b173-1d94-4a85-913b-6aad28cc658c")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR024")
 					(unit 1)
@@ -23866,7 +23866,7 @@
 			(uuid "32db267e-3a9d-4448-a015-735f022b8052")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "D2")
 					(unit 1)
@@ -23947,7 +23947,7 @@
 			(uuid "822cf695-2896-43c3-a217-df20b4cc3efc")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "C3")
 					(unit 1)
@@ -24026,7 +24026,7 @@
 			(uuid "4baca745-a4b0-4c9e-bc65-0236bdf4dce4")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR030")
 					(unit 1)
@@ -24108,7 +24108,7 @@
 			(uuid "369d1e3b-605d-426d-b4c5-44a368432417")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "D5")
 					(unit 1)
@@ -24216,7 +24216,7 @@
 			(uuid "111c84f1-e760-4473-ba6d-4ce02d9b2f31")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "X1")
 					(unit 1)
@@ -24379,7 +24379,7 @@
 			(uuid "77299331-72ed-4c9a-aa3a-f064c27052e8")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "SW1")
 					(unit 1)
@@ -24456,7 +24456,7 @@
 			(uuid "ae44702c-f186-4b5c-9ead-436b754cf027")
 		)
 		(instances
-			(project "Rugged_Monitoring_Assignment_Kshitiz"
+			(project "4-channel_Acquisition_Board_PCB"
 				(path "/a412704f-19ef-4c99-b613-72dc39bcda3f"
 					(reference "#PWR034")
 					(unit 1)
